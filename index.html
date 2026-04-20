@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>김해수남고등학교 1학년 선생님 호출</title>
+    <title>김해수남고등학교 1학년 담임선생님 호출</title>
     <style>
         :root {
             --primary-color: #4a90e2;
@@ -84,7 +84,7 @@
 <body>
 
     <h1>김해수남고등학교 1학년 선생님 호출</h1>
-    <p class="sub-title">김해수남고등학교 1학년 선생님 호출 앱</p>
+    <p class="sub-title">버튼을 한번 누른 뒤 20초 내에 답변이 없으면 자리에 안계신 것입니다.</p>
 
     <div class="container" id="button-container">
         </div>
@@ -107,7 +107,7 @@
         teachers.forEach(t => {
             const btn = document.createElement('button');
             btn.innerHTML = `<span class="class-no">${t.class}</span><span class="teacher-name">${t.name}</span>`;
-            btn.onclick = () => speak(`${t.class} ${t.name} 선생님, 학생이 호출했습니다.`);
+            btn.onclick = () => speak(`${t.class} ${t.name} 선생님, 학생 호출이 있습니다.`);
             container.appendChild(btn);
         });
 
